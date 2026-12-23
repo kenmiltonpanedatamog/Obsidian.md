@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="Obsidian Logo" width="84" />
+<img src="assets/obsidian-logo.svg" alt="Obsidian Logo" width="84" />
 
 # Import Knowledge Skill
 
