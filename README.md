@@ -1,18 +1,19 @@
 <div align="center">
 
-<img src="assets/icon.svg" alt="Import Knowledge Icon" width="84" />
+<img src="assets/icon.svg" alt="Obsidian Logo" width="84" />
 
-# Import Knowledge
+# Import Knowledge Skill
 
-**Turn any PDF, article, transcript, or raw note into a clean, web-verified Obsidian knowledge graph in one prompt.**
+**An agent skill for Obsidian that turns any PDF, article, transcript, or raw note into a clean, web-verified knowledge graph in one prompt.**
 
-![Obsidian](https://img.shields.io/badge/Obsidian-Plain%20Markdown-8a5cf5?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Agent%20Skill-8a5cf5?style=flat-square)
+![Obsidian](https://img.shields.io/badge/Obsidian-Plain%20Markdown-26262c?style=flat-square)
 ![Format](https://img.shields.io/badge/Format-No%20Frontmatter-26262c?style=flat-square)
 ![Scope](https://img.shields.io/badge/Topics-Any%20Domain-a882ff?style=flat-square)
 
 <br />
 
-<img src="assets/preview.png" alt="Import Knowledge Obsidian preview" width="760" />
+<img src="assets/preview.png" alt="Import Knowledge skill preview in Obsidian" width="760" />
 
 </div>
 
