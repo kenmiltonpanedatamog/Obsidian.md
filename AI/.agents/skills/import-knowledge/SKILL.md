@@ -26,10 +26,12 @@ Turn any raw source (transcript, lecture, article, paper, book notes, or URL) on
 ## Workflow
 
 ### 1. Ingest & Archive the Raw Input
-Accept whichever external, uploaded, or pasted input the user gives and keep a copy inside `/home/kmpt/Desktop/Obsidian.md/AI/raw/`:
+Accept whichever file, uploaded attachment, URL, or pasted text the user provides and archive the raw source inside `/home/kmpt/Desktop/Obsidian.md/AI/raw/`:
+- **Files (PDF, DOCX, TXT, MD, etc.):** Preserve and archive the **original file format** (do not replace a PDF/DOCX with a `.txt` export):
+  - **Local file path:** Read/extract its contents to generate the notes, then **move (`mv`)** the original file into `/home/kmpt/Desktop/Obsidian.md/AI/raw/` (renaming cleanly if needed, keeping its original extension such as `.pdf` or `.docx`).
+  - **Chat-uploaded attachment:** Locate the uploaded file in `<appDataDir>/brain/<conversation-id>/.user_uploaded/` and **copy (`cp`)** that original binary file (e.g., `.pdf`, `.docx`) into `/home/kmpt/Desktop/Obsidian.md/AI/raw/` with a clean descriptive filename.
 - **Pasted text:** Read directly from the prompt and save a clean raw copy into `AI/raw/<Source Title>.txt` (or `.md`).
-- **Uploaded attachment / file path:** Read the file (checking `.user_uploaded/` under the conversation artifact directory when a PDF or file is attached in chat without an inline path) and copy it into `AI/raw/` (without modifying or deleting external source files on disk unless asked).
-- **URL:** Fetch the page cleanly (e.g., via `defuddle` or `curl` + HTML-to-Markdown/text extraction, falling back to `search_web` if needed) and save the exported raw content directly into `/home/kmpt/Desktop/Obsidian.md/AI/raw/` (including the source URL).
+- **URL:** If the URL links directly to a document file (e.g., `.pdf`, `.docx`), download and save that original file into `AI/raw/`. For web pages/articles, fetch cleanly (e.g., via `defuddle` or `curl` + HTML-to-Markdown/text extraction, falling back to `search_web` if needed) and save the exported raw content directly into `/home/kmpt/Desktop/Obsidian.md/AI/raw/` (including the source URL).
 
 ### 2. Inventory Existing Notes & Extract Concepts
 1. List only existing notes inside `AI/concepts/` and `AI/` (excluding `AI/raw/`) so you match exact existing filenames and avoid duplicates (check singular/plural, aliases, and parenthetical acronyms).
