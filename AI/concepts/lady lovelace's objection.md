@@ -1,9 +1,9 @@
 # Lady Lovelace's Objection
 
-**Lady Lovelace's objection**—from Ada Lovelace's 1843 *Notes* on [[babbage's engines|Babbage's Analytical Engine]] (revived by Douglas Hartree in 1949)—asserts that a computer "has no pretensions to originate anything" and can only do whatever humans know how to order it to perform.
+**Lady Lovelace's objection**—from Ada Lovelace's 1843 *Notes* on [[babbage's engines|Babbage's Analytical Engine]] (revived by Douglas Hartree, 1949)—asserts computers "have no pretensions to originate anything" and only do what we order.
 
-- Alan Turing replied that any universal computer can imitate a learning machine, and refined the challenge to whether machines can **take us by surprise**—which they frequently do because humans lack instantaneous logical omniscience over all consequences of rules.
-- Anticipating [[emergent behavior]], Turing compared creative minds to **supercritical** atomic piles where one injected idea triggers cascading theories, asking whether [[child machine|learning machines]] can achieve supercriticality ([[computing machinery and intelligence - alan turing (1950)]]).
+- Turing countered via universality and by testing whether machines **take us by surprise**—which they routinely do because humans lack instantaneous logical omniscience over rule consequences.
+- Anticipating [[emergent behavior]], Turing compared creative minds to **supercritical** atomic piles where one idea sparks cascading theories, asking if [[child machine|learning machines]] can become supercritical ([[computing machinery and intelligence - alan turing (1950)]]).
 
 Related: [[babbage's engines]], [[universal computation]], [[child machine]], [[emergent behavior]], [[computing machinery and intelligence - alan turing (1950)]]
-Sources: [Science Museum](https://www.sciencemuseum.org.uk), [University of Bristol](https://www.bris.ac.uk), [IEEE Computer Society](https://www.computer.org)
+Sources: [Science Museum](https://www.sciencemuseum.org.uk), [University of Bristol](https://www.bris.ac.uk)

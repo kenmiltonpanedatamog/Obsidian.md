@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Import Knowledge icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#272434" />
+      <stop offset="100%" stop-color="#17161e" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a882ff" />
+      <stop offset="100%" stop-color="#7c4dff" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4a7ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7c4dff" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded tile -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)" stroke="#3a3450" stroke-width="2.5" />
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="url(#glow)" />
+
+  <!-- Graph edges -->
+  <g stroke="#a882ff" stroke-width="3.5" stroke-linecap="round" opacity="0.72">
+    <line x1="64" y1="34" x2="38" y2="62" />
+    <line x1="64" y1="34" x2="90" y2="62" />
+    <line x1="38" y1="62" x2="64" y2="92" />
+    <line x1="90" y1="62" x2="64" y2="92" />
+    <line x1="38" y1="62" x2="90" y2="62" opacity="0.45" />
+  </g>
+
+  <!-- Center crystal node -->
+  <polygon points="64,46 77,62 64,78 51,62" fill="url(#accent)" />
+  <polygon points="64,46 77,62 64,62" fill="#d4c2ff" opacity="0.5" />
+
+  <!-- Outer Zettelkasten nodes -->
+  <circle cx="64" cy="32" r="8" fill="#1e1c28" stroke="#c4a7ff" stroke-width="3.5" />
+  <circle cx="36" cy="62" r="7.5" fill="#1e1c28" stroke="#a882ff" stroke-width="3.5" />
+  <circle cx="92" cy="62" r="7.5" fill="#1e1c28" stroke="#a882ff" stroke-width="3.5" />
+  <circle cx="64" cy="94" r="8" fill="#1e1c28" stroke="#8a5cf5" stroke-width="3.5" />
+</svg>
