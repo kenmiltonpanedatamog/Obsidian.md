@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Allow the .gitignore file itself
+!.gitignore
+
+# Allow the AI folder and everything inside it
+!AI/
+!AI/**
