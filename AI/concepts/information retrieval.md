@@ -2,9 +2,9 @@
 
 **Information retrieval (IR)** is the science and engineering of indexing, searching, and selecting relevant documents or records from large repositories.
 
-- Vannevar Bush contrasted three selection paradigms in 1945: linear scanning (photocells + [[microphotography and microfilm|microfilm]], as in Emanuel Goldberg's statistical machine and Bush's MIT **Rapid Selector**), hierarchical class switching (automatic telephone exchanges), and [[associative indexing and hypertext]] ([[as we may think - vannevar bush (1945)]]).
-- Linear scanning scales poorly over millions of items, whereas tree indexing forces single-path rules.
-- Modern IR extends these ideas through [[fuzzy search]], [[vector database|vector databases]], and [[retrieval-augmented generation (rag)|RAG]].
+- Vannevar Bush contrasted linear [[microphotography and microfilm|microfilm]] scanning, hierarchical switching, and [[associative indexing and hypertext]] ([[as we may think - vannevar bush (1945)]]).
+- J.C.R. Licklider found ~85% of technical thinking went into finding and preparing data, advocating name-and-pattern lookup via [[trie (prefix tree)|trie memory]] inside networked "thinking centers" ([[man-computer symbiosis - j.c.r. licklider (1960)]]).
+- Modern IR extends these foundations through [[fuzzy search]], [[vector database|vector databases]], and [[retrieval-augmented generation (rag)|RAG]].
 
-Related: [[associative indexing and hypertext]], [[memex]], [[microphotography and microfilm]], [[vector database]], [[retrieval-augmented generation (rag)]], [[as we may think - vannevar bush (1945)]]
+Related: [[associative indexing and hypertext]], [[trie (prefix tree)]], [[memex]], [[vector database]], [[retrieval-augmented generation (rag)]], [[as we may think - vannevar bush (1945)]], [[man-computer symbiosis - j.c.r. licklider (1960)]]
 Sources: [Wikipedia](https://en.wikipedia.org), [UC Berkeley](https://people.ischool.berkeley.edu)
