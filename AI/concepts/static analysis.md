@@ -1,10 +1,10 @@
 # Static Analysis
 
-**Static analysis** is the automated inspection of source code for bugs, security flaws, and style or rule violations *without* executing the program, typically using lexers, parsers, Abstract Syntax Trees (ASTs), and data-flow checks.
+**Static analysis** inspects source code for bugs, security flaws, and rule violations *without* running it, using lexers, parsers, ASTs, and data-flow checks.
 
-- Ranges from basic [[compiler]] warnings and custom lint rules to deep inter-procedural security scanners.
-- Boris Cherny automated recurring code-review comments into lint rules even before LLMs; Claude Code's permission system also uses static analysis.
-- Complements dynamic [[performance profiling]] and runtime [[defense in depth]] checks.
+- Ranges from [[compiler]] warnings to custom lint rules (e.g., Boris Cherny's automated review rules and Claude Code's permissions).
+- Faces a hard limit shown in [[reflections on trusting trust - ken thompson (1984)]]: source scrutiny cannot catch a [[trusting trust attack]] hidden in an untrusted compiler binary.
+- Complements [[performance profiling]], [[diverse double-compiling (ddc)]], and [[defense in depth]].
 
-Related: [[compiler]], [[formal methods]], [[software invariants]], [[harness engineering]], [[lex fridman podcast - boris cherny and katelyn lesse]]
-Sources: [IBM](https://www.ibm.com), [NIST](https://www.nist.gov)
+Related: [[compiler]], [[formal methods]], [[software invariants]], [[harness engineering]], [[trusting trust attack]], [[diverse double-compiling (ddc)]], [[lex fridman podcast - boris cherny and katelyn lesse]], [[reflections on trusting trust - ken thompson (1984)]]
+Sources: [IBM](https://www.ibm.com), [NIST](https://www.nist.gov), [ACM](https://www.acm.org)
