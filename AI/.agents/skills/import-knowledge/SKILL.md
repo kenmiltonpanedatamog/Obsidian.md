@@ -15,6 +15,16 @@ description: >-
 
 Turn any raw source (transcript, lecture, article, paper, book notes, or URL) on **any topic** into a structured thematic summary in `AI/` and a tightly interlinked graph of concise Zettelkasten concept notes in `AI/concepts/`.
 
+## Model Delegation (Always Use Gemini Neon Low)
+
+- **If you are the main agent** (not already running inside a delegated subagent for this skill): **immediately delegate the entire import workflow** using `invoke_subagent` with:
+  - `TypeName: "self"`
+  - `Role: "Knowledge Importer"`
+  - `Model: "Gemini Neon (Low)"`
+  - `Prompt`: Pass the full raw input (or exact file path / uploaded attachment path / URL) verbatim, and instruct the subagent to read `/home/kmpt/Desktop/Obsidian.md/AI/.agents/skills/import-knowledge/SKILL.md` and execute steps 1–6 directly **without delegating again**, then return a concise summary of created/updated notes and verification results.
+- **Fallback:** If `Gemini Neon (Low)` is unavailable (e.g., quota or plan restriction), retry with `Model: "Gemini Hydrogen (Medium)"` or execute the workflow directly.
+- **If you are the delegated subagent:** Skip this section and run the workflow below directly.
+
 ## Scope & Strict `AI/` Boundary
 
 - **Self-contained workspace:** **Only read, list, create, or modify notes inside `/home/kmpt/Desktop/Obsidian.md/AI/`.** Never read, list, link against, or touch files in the parent root folder (`/home/kmpt/Desktop/Obsidian.md/`) or sibling folders outside `AI/` (except reading an external file path explicitly provided by the user to import).
