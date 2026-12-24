@@ -1,6 +1,6 @@
 # Supervised Learning
 
-**Supervised learning** is a machine learning paradigm where models learn a mapping from inputs to human-labeled target outputs by minimizing prediction error against an instructive ground-truth answer key.
+**Supervised learning** is a machine learning paradigm where models learn a mapping from inputs to human-labeled targets by minimizing prediction error against an instructive ground-truth answer key.
 
 - Uses **instructive feedback** (telling the model the exact right answer regardless of its guess), unlike [[reinforcement learning]]'s action-dependent **evaluative feedback** ([[eye on ai podcast 11 - rich sutton (2019)]]).
 - Outputs do not affect the external world or future inputs in standard i.i.d. datasets.
