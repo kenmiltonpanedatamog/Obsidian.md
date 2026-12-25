@@ -4,11 +4,6 @@
 # Allow the .gitignore file itself
 !.gitignore
 
-# Allow the repository README and visual assets
-!README.md
-!assets/
-!assets/**
-
 # Allow only AI/concepts/
 !AI/
 AI/*
