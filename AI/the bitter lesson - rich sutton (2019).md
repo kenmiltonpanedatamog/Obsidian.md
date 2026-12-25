@@ -2,6 +2,9 @@
 
 A foundational essay by Rich Sutton arguing that across 70 years of AI research, general methods leveraging massive computation consistently outperform approaches built on hand-crafted human domain knowledge—a principle formalized as [[the bitter lesson]].
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/BitterLesson.html) | Raw: [[raw/The Bitter Lesson.md]]
+
 ---
 
 ## 1. The Core Thesis & Moore's Law

@@ -2,6 +2,9 @@
 
 A convocation speech reflecting on public panic and excitement around AI, arguing that true human-level [[artificial general intelligence (agi)|machine minds]] have not yet arrived, and urging society to welcome future machine intelligence with humility.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/ConvocationAddress.html) | Raw: [[raw/ConvocationAddress.txt]]
+
 ---
 
 ## 1. Hype vs. Reality After 70 Years of AI

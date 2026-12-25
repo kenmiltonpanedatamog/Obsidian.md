@@ -2,6 +2,9 @@
 
 A practical style guide for scientific papers and dissertations centered on [[technical writing principles|clarity, conciseness, and precision]]—organizing ideas cleanly so readers grasp claims with minimal short-term memory load.
 
+
+Source: [Google Docs](https://docs.google.com/document/d/1EKhufclxlvF0RDA3oR0Dp02iTH5biCDguE7Ou7Sprzo/edit) | Raw: [[raw/AdviceGeneralTechnicalWriting.txt]]
+
 ---
 
 ## 1. Structure, Precision & Separation

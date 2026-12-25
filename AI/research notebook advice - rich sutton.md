@@ -2,6 +2,9 @@
 
 A short guide on keeping a daily research notebook as a deliberate space for thinking, framing ambitious questions, and refining ideas in writing ([[technical writing principles]]).
 
+
+Source: [Google Docs](https://docs.google.com/document/d/1Qms-LiwNAlGNPL5cz0dcoxGHjkh3aeD5SpZIedmL6B4/edit?usp=sharing) | Raw: [[raw/AdviceResearchNotebook.txt]]
+
 ---
 
 ## 1. Daily Habit & Purpose

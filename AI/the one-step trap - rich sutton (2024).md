@@ -2,6 +2,9 @@
 
 A concise critique warning against assuming an [[ai agent]] can learn a single-step transition world model and "roll it out" iteratively to predict long-term consequences.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/OneStepTrap.html) | Raw: [[raw/OneStepTrap.txt]]
+
 ---
 
 ## 1. Why One-Step World Models Fail

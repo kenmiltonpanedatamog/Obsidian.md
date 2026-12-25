@@ -2,6 +2,9 @@
 
 Ben Moseley and Peter Marks diagnose complexity as the root cause of most software failures and argue that most of it is accidental rather than inherent. They adopt Brooks's essential/accidental vocabulary but define "essential" more strictly as complexity users must care about; most mutable state, explicit control, and code volume are accidental. After critiquing object-oriented, functional, and logic programming, they propose two rules—**avoid and separate**—and sketch a hypothetical **Functional Relational Programming (FRP)** architecture built from [[functional programming]] and Codd's [[relational model]].
 
+
+Source: [Papers We Love (PDF)](https://curtclifton.net/papers/MoseleyMarks06a.pdf) | Raw: [[raw/out of the tar pit - ben moseley and peter marks (2006).pdf]]
+
 ---
 
 ## 1. Complexity as the Root Cause

@@ -2,6 +2,9 @@
 
 A philosophical essay advocating a **subjective viewpoint** for AI—arguing that an agent's private sensorimotor experience (sensation and action) is primary data, while the objective physical world is a secondary explanatory hypothesis.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/SubjectiveKnowledge.html) | Raw: [[raw/SubjectiveKnowledge.txt]]
+
 ---
 
 ## 1. Subjective Experience vs. Objective Realism

@@ -2,6 +2,9 @@
 
 A wide-ranging biographical and technical interview with Craig Smith tracing Rich Sutton's path from introspective childhood questions to founding [[reinforcement learning]] and [[temporal difference (td) learning|TD learning]], surviving cancer, and forecasting human-level AI.
 
+
+Source: [Eye on AI (Transcript)](https://www.eye-on.ai/s/EP11RichSuttonTranscriptv2.docx) | Raw: [[raw/EyeOnAI_EP11_RichSutton.txt]]
+
 ---
 
 ## 1. Early Spark & Behavioral Psychology Roots

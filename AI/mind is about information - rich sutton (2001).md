@@ -2,6 +2,9 @@
 
 An essay arguing that "mind" is defined by **choice** and **purpose**—an informational process transforming distinctions into decisions ("bits into other bits") rather than a material substance.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/Information.html) | Raw: [[raw/Information.txt]]
+
 ---
 
 ## 1. Mind Is Computational, Not Material

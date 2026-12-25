@@ -2,6 +2,9 @@
 
 An early diagnosis (precursor to [[the bitter lesson]]) arguing that AI went astray by relying on human-engineered cleverness rather than turning responsibility over to the AI system to scale and maintain its own knowledge.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/WrongWithAI.html) | Raw: [[raw/WrongWithAI.txt]]
+
 ---
 
 ## 1. The Scaling Limit of the "Engineering Stance"

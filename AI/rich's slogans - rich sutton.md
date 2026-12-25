@@ -2,6 +2,9 @@
 
 A concise collection of ten research aphorisms curated by Rich Sutton (University of Alberta RLAI lab) to guide day-to-day AI and [[reinforcement learning]] research.
 
+
+Source: [Incomplete Ideas](http://incompleteideas.net/rlai.cs.ualberta.ca/RLAI/richsprinciples.html) | Raw: [[raw/RichsSlogans.txt]]
+
 ---
 
 ## 1. Agent-Centric Design & Verification

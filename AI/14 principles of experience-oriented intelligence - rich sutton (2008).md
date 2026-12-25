@@ -2,6 +2,9 @@
 
 A crisp 14-point manifesto summarizing Rich Sutton's computational architecture for [[ai agent|experience-oriented agents]], framed at the computational abstraction level of [[marr's levels of analysis]].
 
+
+Source: [Incomplete Ideas (PDF)](http://www.incompleteideas.net/RLAIcourse2009/principles2.pdf) | Raw: [[raw/14PrinciplesOfEOAI.txt]]
+
 ---
 
 ## 1. Goals, State, and Reactive Action

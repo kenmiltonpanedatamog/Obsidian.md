@@ -2,6 +2,9 @@
 
 A foundational paper arguing that AI is stalled because humans still manually verify and maintain knowledge bases, and proposing that all world knowledge be grounded as explicit, testable predictions over raw sensorimotor **experience**.
 
+
+Source: [Incomplete Ideas (PDF)](http://www.incompleteideas.net/RLAIcourse2009/eoai.pdf) | Raw: [[raw/HalfAManifesto_eoai.txt]]
+
 ---
 
 ## 1. Experience as the Core Data of AI

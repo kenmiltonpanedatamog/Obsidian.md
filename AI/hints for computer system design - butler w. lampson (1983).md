@@ -2,6 +2,9 @@
 
 Butler W. Lampson distills practical system-design advice into slogans organized along two axes: **why** a hint helps (functionality, speed, or fault-tolerance) and **where** it applies (completeness, interfaces, or implementation). Drawing on his experience with systems such as Alto, Dorado, Ethernet, Pilot, Tenex, Interlisp-D, Mesa, Smalltalk, Bravo, Star, Dover, Grapevine, ARPANET, and Pup, he presents these hints not as laws or foolproof recipes but as useful heuristics and cautionary tales about interfaces, [[abstraction layers]], performance, and reliability.
 
+
+Source: [ACM Digital Library](https://dl.acm.org/doi/10.1145/800217.806614) | Raw: [[raw/hints for computer system design - butler w. lampson (1983).pdf]]
+
 ---
 
 ## 1. Framing: Why and Where Hints Apply

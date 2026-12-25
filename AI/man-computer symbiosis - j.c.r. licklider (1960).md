@@ -2,6 +2,9 @@
 
 In his landmark March 1960 paper in *IRE Transactions on Human Factors in Electronics* (Vol. HFE-1, pp. 4–11), psychologist and computer scientist J.C.R. Licklider defines [[man-computer symbiosis]]—a tightly coupled, real-time cooperative partnership between humans and electronic computers that laid the conceptual foundation for [[human-computer interaction (hci)|HCI]], [[time-sharing system|time-sharing]], [[graphical user interface (gui)|GUIs]], and [[arpanet]].
 
+
+Source: [MIT CSAIL](https://groups.csail.mit.edu/medg/people/psz/Licklider.html) | Raw: [[raw/Man-Computer Symbiosis - J.C.R. Licklider (1960).md]]
+
 ---
 
 ## 1. Symbiosis Between "Mechanically Extended Man" and Autonomous AI

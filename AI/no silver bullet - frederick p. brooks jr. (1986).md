@@ -2,6 +2,9 @@
 
 Frederick P. Brooks Jr.'s classic essay argues that no single technological or managerial breakthrough—no "silver bullet"—will produce an order-of-magnitude gain in software productivity, reliability, and simplicity within a decade. The real difficulty lies in [[essential and accidental complexity]]: fashioning precise, interlocking conceptual structures, not merely representing them in code. Writing amid the [[software crisis]] of missed schedules and overrun budgets, Brooks separates inherent difficulties from past accidental gains and proposes attacks on the essence through [[rapid prototyping]], [[incremental development]], and cultivating great designers.
 
+
+Source: [IEEE Computer](https://doi.org/10.1109/MC.1987.1663532) | Raw: [[raw/no silver bullet - frederick p. brooks jr. (1986).pdf]]
+
 ---
 
 ## 1. The Core Thesis

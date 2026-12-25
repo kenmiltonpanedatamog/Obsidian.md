@@ -2,6 +2,9 @@
 
 In his August 1984 *Communications of the ACM* [[turing award]] lecture (for the 1983 award shared with Dennis Ritchie), Ken Thompson demonstrates the [[trusting trust attack]]—combining a [[quine (self-reproducing program)|self-reproducing program]] with [[compiler bootstrapping]] to build a self-perpetuating compiler backdoor that leaves zero trace in source code, exposing the fundamental limits of source-level trust and [[supply chain attack|software supply chain]] security.
 
+
+Source: [ACM Digital Library](https://dl.acm.org/doi/10.1145/358198.358210) | Raw: [[raw/Reflections on Trusting Trust - Ken Thompson (1984).pdf]]
+
 ---
 
 ## 1. Turing Award Context & Collaboration with Ritchie

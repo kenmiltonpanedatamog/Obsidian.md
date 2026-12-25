@@ -2,6 +2,9 @@
 
 In their landmark July 1974 *Communications of the ACM* paper (revised from the 4th ACM SOSP, October 1973), Bell Laboratories researchers Dennis M. Ritchie and Ken Thompson describe the architecture, hierarchical file system, process model, and command interface of UNIX—a lean, general-purpose [[time-sharing system]] for DEC PDP-11 minicomputers built around [[everything is a file]], the [[fork-exec model]], [[unix pipes and filters]], and a user-space [[unix shell]].
 
+
+Source: [ACM Digital Library](https://dl.acm.org/doi/10.1145/357980.358014) | Raw: [[raw/The UNIX Time-Sharing System - Dennis Ritchie and Ken Thompson (1974).pdf]]
+
 ---
 
 ## 1. Origins, Hardware Environment & Rewrite in C

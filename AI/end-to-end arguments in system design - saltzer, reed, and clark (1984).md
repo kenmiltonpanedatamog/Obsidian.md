@@ -2,6 +2,9 @@
 
 Saltzer, Reed, and Clark articulate the **end-to-end argument** as a principle for placing functions among the modules of a distributed computer system. A function needed for application correctness can usually be implemented completely and correctly only with the knowledge and help of the application at the endpoints; low-level implementations are often incomplete and justified mainly as performance enhancements. Through file transfer, encryption, duplicate suppression, ordering, and transaction examples, the paper shows why reliable distributed systems still require endpoint responsibility and why this guideline—not an absolute rule—should guide layered design.
 
+
+Source: [MIT (PDF)](https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf) | Raw: [[raw/end-to-end arguments in system design - saltzer, reed, and clark (1984).pdf]]
+
 ---
 
 ## 1. The End-to-End Argument

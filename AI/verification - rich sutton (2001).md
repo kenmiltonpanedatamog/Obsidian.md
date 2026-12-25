@@ -2,6 +2,9 @@
 
 A deep dive into **autonomous verification**, showing why grounding knowledge in action and perception is necessary—but insufficient—unless an AI attaches explicit tests to verify and self-correct its beliefs.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/Verification.html) | Raw: [[raw/Verification.txt]]
+
 ---
 
 ## 1. Grounding vs. Autonomous Verification

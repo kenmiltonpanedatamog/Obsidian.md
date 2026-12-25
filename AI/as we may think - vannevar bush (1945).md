@@ -2,6 +2,9 @@
 
 In his landmark July 1945 *Atlantic Monthly* essay, Vannevar Bush—wartime Director of the [[office of scientific research and development (osrd)|OSRD]]—calls on postwar scientists to tackle [[information overload]] by building mechanized tools for recording, computing, and consulting human knowledge, culminating in his vision of the [[memex]] and [[associative indexing and hypertext]].
 
+
+Source: [The Atlantic](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) | Raw: [[raw/As We May Think - Vannevar Bush (1945).txt]]
+
 ---
 
 ## 1. Postwar Mission & the Crisis of Information Overload

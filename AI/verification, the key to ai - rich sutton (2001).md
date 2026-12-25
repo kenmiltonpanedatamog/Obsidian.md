@@ -2,6 +2,9 @@
 
 An essay introducing **The Verification Principle**: an AI system can create and maintain knowledge only to the extent that it can verify that knowledge itself without human intervention.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/KeytoAI.html) | Raw: [[raw/KeytoAI.txt]]
+
 ---
 
 ## 1. The Verification Principle & Scaling Limits

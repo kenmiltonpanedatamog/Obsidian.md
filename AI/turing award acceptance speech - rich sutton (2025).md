@@ -2,6 +2,9 @@
 
 Rich Sutton's acceptance remarks upon receiving the 2024 ACM A.M. [[turing award]] (jointly with Andrew Barto) for establishing the foundations of [[reinforcement learning]].
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/TuringSpeech.html) | Raw: [[raw/TuringSpeech.txt]]
+
 ---
 
 ## 1. Lineage of Reinforcement Learning

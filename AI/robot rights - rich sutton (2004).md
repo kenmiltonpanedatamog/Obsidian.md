@@ -2,6 +2,9 @@
 
 Debate notes arguing "Yes" to the question *"Should artificially intelligent robots have the same rights as people?"*—framing human-level AI as persons and progeny rather than property or slaves.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/rlai.cs.ualberta.ca/robotrightssutton.html) | Raw: [[raw/RobotRights.txt]]
+
 ---
 
 ## 1. Defining Personhood & Basic Rights

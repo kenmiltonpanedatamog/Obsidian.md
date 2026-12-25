@@ -2,6 +2,9 @@
 
 A speech presented at a SAIR Foundation workshop arguing that pure [[generative ai]] mimics data without achieving true scientific creativity—which requires **Discovery** via [[blind variation and selective retention (bvsr)]].
 
+
+Source: [Google Docs](https://docs.google.com/document/d/1gpsSZyp_-rgGno91wP0J_GKNtIBduIQyrHA7XYBjyEc/edit?usp=sharing) | Raw: [[raw/AICreativityAndDiscovery.txt]]
+
 ---
 
 ## 1. The Limit of Generative AI: Novel OR Good, Never Both

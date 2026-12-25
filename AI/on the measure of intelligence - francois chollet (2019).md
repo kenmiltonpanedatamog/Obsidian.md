@@ -2,6 +2,9 @@
 
 In *On the Measure of Intelligence* (arXiv:1911.01547, Nov 2019), François Chollet critiques skill-focused AI benchmarking, formalizes intelligence as [[skill-acquisition efficiency]] over a human-relevant scope using [[algorithmic information theory (ait)|Algorithmic Information Theory]], and introduces the [[abstraction and reasoning corpus (arc)|Abstraction and Reasoning Corpus (ARC)]].
 
+
+Source: [arXiv:1911.01547](https://arxiv.org/abs/1911.01547) | Raw: [[raw/On the Measure of Intelligence - Francois Chollet (2019).pdf]]
+
 ---
 
 ## 1. Historical Conceptions of Intelligence & Benchmarking Pitfalls

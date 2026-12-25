@@ -2,6 +2,9 @@
 
 Conversation with **Boris Cherny** (lead of Claude Code) and **Katelyn Lesse** (lead of Claude Platform Engineering) at Anthropic, exploring how [[ai agent|AI agents]] transformed software engineering, [[harness engineering]], [[multi-agent system|multi-agent architectures]], AI security, and the future of building software.
 
+
+Source: [Lex Fridman Podcast #507](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript) | Raw: [[raw/Anthropic, Claude, Claude Code, AI Agents & the Future of Programming Lex Fridman Podcast 507.txt]]
+
 ---
 
 ## 1. The Shift to 100% AI-Written Code & New Workflows

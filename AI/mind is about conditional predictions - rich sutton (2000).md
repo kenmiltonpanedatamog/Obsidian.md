@@ -2,6 +2,9 @@
 
 An essay proposing that mental activity and human concepts are fundamentally **conditional predictions**—specifically predictions conditioned on state, policy, and triggering outcomes—formalized within [[markov decision process (mdp)|MDPs]] and [[reinforcement learning]].
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/ConditionalPredictions.html) | Raw: [[raw/ConditionalPredictions.txt]]
+
 ---
 
 ## 1. Predictions as the Core of Mind

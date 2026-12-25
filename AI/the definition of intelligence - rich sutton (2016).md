@@ -2,6 +2,9 @@
 
 A short essay refining John McCarthy's definition of intelligence by pairing goal achievement with Daniel Dennett's [[the intentional stance]], arguing that having a goal is observer-relative rather than an intrinsic physical property.
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/DefinitionOfIntelligence.html) | Raw: [[raw/DefinitionOfIntelligence.txt]]
+
 ---
 
 ## 1. Intelligence as Computational Goal Achievement

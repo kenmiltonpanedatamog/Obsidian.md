@@ -2,6 +2,9 @@
 
 In his landmark October 1950 *Mind* (Vol. 59, No. 236, pp. 433–460) paper, Alan Turing replaces the ambiguous question "Can machines think?" with the operational [[turing test|Imitation Game]], grounds machine intelligence in [[universal computation]] and [[stored-program architecture]], rebuts nine philosophical and technical objections, and lays out the blueprint for [[child machine|learning machines]].
 
+
+Source: [Mind / Oxford Academic](https://academic.oup.com/mind/article/LIX/236/433/986238) | Raw: [[raw/Computing Machinery and Intelligence - Alan Turing (1950).pdf]]
+
 ---
 
 ## 1. The Imitation Game & Reframing "Machine" (§1–§3)

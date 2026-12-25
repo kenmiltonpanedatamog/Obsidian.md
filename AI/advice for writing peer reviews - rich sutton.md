@@ -2,6 +2,9 @@
 
 A practical guide to writing respectful, constructive, and editor-friendly academic [[peer review|peer reviews]], built around the premise that *"the author is king."*
 
+
+Source: [Incomplete Ideas](http://www.incompleteideas.net/IncIdeas/ReviewAdvice.html) | Raw: [[raw/ReviewAdvice.txt]]
+
 ---
 
 ## 1. Five-Part Structure of an Ideal Review
