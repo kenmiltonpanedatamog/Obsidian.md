@@ -10,8 +10,14 @@ AI/*
 !AI/concepts/
 !AI/concepts/**
 
-# Allow Essays/ (excluding its .obsidian config)
+# Allow Essays/
 !Essays/
 !Essays/**
-Essays/.obsidian/
-Essays/.obsidian/**
+
+# Ignore Obsidian configuration and workspace files everywhere
+.obsidian/
+**/.obsidian/
+**/.obsidian/**
+.trash/
+**/.trash/
+**/.trash/**
