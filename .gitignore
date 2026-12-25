@@ -9,6 +9,14 @@
 !assets/
 !assets/**
 
-# Allow the AI folder and everything inside it
+# Allow only AI/concepts/
 !AI/
-!AI/**
+AI/*
+!AI/concepts/
+!AI/concepts/**
+
+# Allow Essays/ (excluding its .obsidian config)
+!Essays/
+!Essays/**
+Essays/.obsidian/
+Essays/.obsidian/**
